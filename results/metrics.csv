@@ -1,0 +1,17 @@
+model,dataset,detector,pairs,pairs_detected,accuracy,accuracy_std,accuracy_all_pairs,ms_per_image
+ArcFace,lfw,yunet,6000,5885,96.55,0.54,95.87,163.3
+ArcFace,cfp_ff,yunet,7000,6973,97.89,0.88,97.89,163.3
+ArcFace,celeba,yunet,6000,5673,93.42,1.46,91.45,163.3
+ArcFace,vggface2,yunet,6000,4843,88.07,1.49,81.57,163.3
+Facenet512,lfw,yunet,6000,5885,97.15,0.74,96.73,223.7
+Facenet512,cfp_ff,yunet,7000,6973,97.72,0.57,97.73,223.7
+Facenet512,celeba,yunet,6000,5673,95.4,1.23,94.28,223.7
+Facenet512,vggface2,yunet,6000,4843,92.26,1.39,89.13,223.7
+SFace,lfw,yunet,6000,5885,84.36,1.96,83.98,33.6
+SFace,cfp_ff,yunet,7000,6973,86.43,1.27,86.47,33.6
+SFace,celeba,yunet,6000,5673,82.98,2.2,81.7,33.6
+SFace,vggface2,yunet,6000,4843,80.4,1.55,75.83,33.6
+Dlib,lfw,yunet,6000,5885,92.05,1.55,91.35,105.7
+Dlib,cfp_ff,yunet,7000,6973,96.23,0.94,96.21,105.7
+Dlib,celeba,yunet,6000,5673,86.25,1.54,84.7,105.7
+Dlib,vggface2,yunet,6000,4843,79.58,1.72,75.0,105.7
